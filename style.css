@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f5e9;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #2e7d32;
+}
+
+.instruction {
+    background: #e3f2fd;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+canvas {
+    border: 2px solid #2e7d32;
+    max-width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.color-box {
+    width: 120px;
+    height: 120px;
+    margin: 15px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.rgb-values {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.health-status {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.healthy {
+    background: #4caf50;
+    color: white;
+}
+
+.stressed {
+    background: #ff9800;
+    color: white;
+}
+
+.sick {
+    background: #f44336;
+    color: white;
+}

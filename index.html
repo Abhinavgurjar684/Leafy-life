@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leafy Life - Plant Health Predictor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌿 Leafy Life</h1>
+        <h3>Smart Plant Health Detection Using Leaf Color Analysis</h3>
+
+        <div class="instruction">
+            Upload a leaf image and click on the leaf.<br>
+            The system will analyze the color and predict plant health.
+        </div>
+
+        <input type="file" id="imageUpload" accept="image/*">
+
+        <br><br>
+
+        <canvas id="imageCanvas" width="500" height="350"></canvas>
+
+        <div class="color-box" id="colorBox"></div>
+
+        <div class="rgb-values" id="rgbValue">
+            RGB: -- , -- , --
+        </div>
+
+        <div class="health-status" id="healthStatus">
+            Upload an image and click on the leaf.
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
